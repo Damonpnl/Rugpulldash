@@ -1,0 +1,36 @@
+# Environment and secrets
+.env
+.env.local
+*.env
+
+# Python
+.venv/
+.venv.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / editor
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (signal-engine)
+node_modules/
+
+# Docs: only README.md, DUNE_SETUP.md, docs/risk-model.md are pushed
+ARCHITECTURE_IMPROVEMENTS.md
+CLEANUP_SUMMARY.md
+CLAUDE.md
+REVIEW_OPEN_SOURCE_READINESS.md
+signal-engine/README.md

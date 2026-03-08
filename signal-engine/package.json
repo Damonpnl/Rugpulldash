@@ -1,0 +1,23 @@
+{
+  "name": "rug-pull-signal-engine",
+  "version": "1.0.0",
+  "description": "Modular on-chain rug risk signal engine for ERC20 tokens",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "echo Building... && tsc && echo Build complete. Output in dist/",
+    "run": "node dist/cli.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "bin": {
+    "rug-signal-score": "dist/cli.js"
+  },
+  "keywords": ["ethereum", "erc20", "rug-pull", "risk"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {}
+}
