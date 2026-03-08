@@ -1,5 +1,5 @@
 # Rug Pull Signal Dashboard
-
+(human + AI made)
 A Streamlit MVP that analyzes **recent Ethereum tokens** for common rug pull red flags and surfaces a simple risk score and plain-English explanations. Built for the **SafeChain** initiative as an educational risk tool for young investors.
 
 **Versions:**  
